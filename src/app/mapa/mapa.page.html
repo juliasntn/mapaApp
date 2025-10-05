@@ -1,0 +1,22 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Mapa</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <div id="map"></div>
+
+  <ion-item>
+    <ion-label position="floating">CEP</ion-label>
+    <ion-input [(ngModel)]="cep"></ion-input>
+  </ion-item>
+
+  <ion-item>
+    <ion-label position="floating">Número</ion-label>
+    <ion-input [(ngModel)]="numero"></ion-input>
+  </ion-item>
+
+  <ion-button expand="full" (click)="salvarEndereco()">Salvar</ion-button>
+  <ion-button expand="full" [routerLink]="['/lista']" [state]="{ enderecos: enderecos }">Ver Endereços</ion-button>
+</ion-content>

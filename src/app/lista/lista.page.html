@@ -1,0 +1,19 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Endereços</ion-title>
+  </ion-toolbar>
+</ion-header>
+<ion-content>
+  <ion-list>
+    <ion-item *ngFor="let item of enderecos">{{ item.endereco }}</ion-item>
+  </ion-list>
+</ion-content>
+<ion-footer>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-button routerLink="/mapa">Mapa</ion-button>
+      <ion-button routerLink="/lista">Lista</ion-button>
+      <ion-button routerLink="/identificacao">Identificação</ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-footer>

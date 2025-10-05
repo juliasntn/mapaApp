@@ -1,0 +1,80 @@
+# 📍 mapaApp — Localize, visualize, salve!
+
+![Ionic](https://img.shields.io/badge/Ionic-Framework-blue)
+![Angular](https://img.shields.io/badge/Angular-Standalone-red)
+![Leaflet](https://img.shields.io/badge/Leaflet-Maps-green)
+![Status](https://img.shields.io/badge/Projeto-Em%20Desenvolvimento-yellow)
+
+Aplicativo web desenvolvido com **Ionic + Angular** que permite ao usuário buscar endereços via **CEP**, visualizar a localização no **mapa interativo** e salvar os dados. Ideal para projetos de geolocalização, cadastro de endereços ou estudos com APIs públicas.
+
+---
+
+## ✨ Funcionalidades
+
+- 🔎 Busca de endereço via [ViaCEP](https://viacep.com.br/)
+- 🌍 Geolocalização com [Nominatim](https://nominatim.openstreetmap.org/)
+- 🗺️ Mapa interativo com [Leaflet](https://leafletjs.com/)
+- 📌 Marcação de endereço no mapa
+- 🧠 Armazenamento em memória
+- 📋 Visualização de lista de endereços salvos
+- 👤 Página de identificação do usuário
+
+---
+
+## 🧰 Tecnologias utilizadas
+
+| Tecnologia | Função |
+|------------|--------|
+| Ionic      | Interface e navegação mobile/web |
+| Angular    | Estrutura do app com componentes standalone |
+| Leaflet    | Renderização de mapas e marcadores |
+| Axios      | Requisições HTTP para APIs externas |
+| ViaCEP     | Consulta de endereço por CEP |
+| Nominatim  | Conversão de endereço em coordenadas geográficas |
+
+---
+
+## 🚀 Como rodar o projeto
+
+```bash
+# Clone o repositório
+git clone https://github.com/seu-usuario/mapaApp.git
+cd mapaApp
+
+# Instale as dependências
+npm install
+
+# Rode o projeto localmente
+ionic serve
+```
+
+---
+
+## 🗂️ Estrutura de páginas
+
+- `mapa`: página principal com mapa e formulário de CEP
+- `lista`: exibe os endereços salvos
+- `identificacao`: mostra os dados do usuário
+
+
+## ⚠️ Observações
+
+- O CEP deve ser digitado com traço (`XXXXX-XXX`) para garantir compatibilidade com a API.
+- Os dados são armazenados apenas em memória — não persistem após recarregar a página.
+- O mapa pode demorar alguns segundos para carregar os tiles dependendo da conexão.
+
+---
+
+## 📄 Licença
+
+Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
+
+---
+
+## 👩‍💻 Desenvolvedora
+
+**Julia Raymundo de Santana**  
+🎓 Curso: Análise e Desenvolvimento de Sistemas  
+🏫 Unidade: Campo Grande  
+🌙 Turno: Noite  
+

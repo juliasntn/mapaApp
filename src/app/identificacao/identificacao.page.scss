@@ -1,0 +1,9 @@
+.foto-circular {
+  width: 150px; /* ajuste o tamanho como quiser */
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto; /* centraliza a imagem */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2); /* opcional: sombra para destacar */
+}
